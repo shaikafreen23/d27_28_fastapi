@@ -86,3 +86,4 @@ with db.cursor() as cursor:
     with db.cursor() as cursor:
      cursor.execute("SELECT * FROM students")
     print(cursor.fetchall())
+# Updated my FastAPI project
