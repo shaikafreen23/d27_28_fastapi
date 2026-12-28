@@ -10,9 +10,9 @@ app = FastAPI(title="Student API")
 def get_connection():
     return psycopg2.connect(
         host=os.getenv("DB_HOST"),
-        user=os.getenv("avnadmin"),
-        password=os.getenv("AVNS_tkYyPqpTuYvmZCFmojs"),
-        database=os.getenv("defaultdb"),
+        user=os.getenv("DB_USER"),
+        password=os.getenv("DB_PASSWORD"),
+        database=os.getenv("DB_NAME"),
         port=int(os.getenv("DB_PORT", "18707")),
         sslmode="require"
     )
