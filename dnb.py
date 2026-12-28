@@ -13,7 +13,7 @@ def get_connection():
         user=os.getenv("avnadmin"),
         password=os.getenv("AVNS_tkYyPqpTuYvmZCFmojs"),
         database=os.getenv("defaultdb"),
-        port=int(os.getenv( "18707")),
+        port=int(os.getenv("DB_PORT", "18707")),
         sslmode="require"
     )
 
