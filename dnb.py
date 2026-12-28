@@ -9,7 +9,7 @@ app = FastAPI(title="Student API")
 # PostgreSQL connection function
 def get_connection():
     return psycopg2.connect(
-        host=os.getenv("pg-15984c1-afreenshafi98-2eaf.i.aivencloud.com"),
+        host=os.getenv("DB_HOST"),
         user=os.getenv("avnadmin"),
         password=os.getenv("AVNS_tkYyPqpTuYvmZCFmojs"),
         database=os.getenv("defaultdb"),
